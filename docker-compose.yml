@@ -1,0 +1,12 @@
+services:
+  blue-service:
+    build:
+      context: ./blue-team
+    container_name: blue-service
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./artifacts/blue-logs:/var/log/blue
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

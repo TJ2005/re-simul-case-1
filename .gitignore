@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+artifacts/blue-logs/*.jsonl
+artifacts/c2-logs/*.jsonl
